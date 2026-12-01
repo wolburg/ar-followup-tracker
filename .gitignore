@@ -1,0 +1,11 @@
+# Nunca subir datos reales
+*.xlsx
+*.xls
+*.csv
+*.json
+*.XLSX
+# Excepción: solo los ejemplos ficticios
+!sample_data/sample_customers.xlsx
+!sample_data/sample_sap_export.xlsx
+bitacora.md
+__pycache__/
